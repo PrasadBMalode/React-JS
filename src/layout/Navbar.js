@@ -15,7 +15,7 @@ export default function Navbar() {
           color: "black",
           padding: "10px 20px",
           border: "none",
-          cursor: "pointer" 
+          cursor: "pointer",
         }}
         to="/adduser"
       >
